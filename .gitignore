@@ -1,0 +1,15 @@
+# Virtual environment
+env/
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite database
+db.sqlite3
+
+# Static & media (if generated)
+staticfiles/
+media/
